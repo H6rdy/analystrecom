@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "finviz",
-    "generated_at_utc": "2026-11-28T04:48:57Z"
+    "generated_at_utc": "2026-11-29T03:47:45Z"
   },
   "sp500_proxy": {
     "symbol": "SPY",
     "price": 728.32,
     "change_pct": null,
-    "asof_utc": "2026-11-28T04:48:58Z"
+    "asof_utc": "2026-11-29T03:47:45Z"
   },
   "rows": [
     {
@@ -1499,8 +1499,8 @@
       "sector": "Energy",
       "industry": "Oil & Gas E&P",
       "price": 136.8,
-      "target_price": 154.31,
-      "upside_pct": 12.799707602339172,
+      "target_price": 154.27,
+      "upside_pct": 12.770467836257303,
       "upside_bucket": "10%~20%",
       "recom_score": 1.94,
       "recom_score_weighted": 1.94,
@@ -6038,8 +6038,8 @@
       "target_price": 263.81,
       "upside_pct": 21.113763658066297,
       "upside_bucket": "20%~30%",
-      "recom_score": 1.9,
-      "recom_score_weighted": 1.9,
+      "recom_score": 1.95,
+      "recom_score_weighted": 1.95,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
@@ -6080,8 +6080,8 @@
       "target_price": 174.43,
       "upside_pct": 1.4304820608245672,
       "upside_bucket": "0%~10%",
-      "recom_score": 2.56,
-      "recom_score_weighted": 2.56,
+      "recom_score": 2.6,
+      "recom_score_weighted": 2.6,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
@@ -6248,8 +6248,8 @@
       "target_price": 430.5,
       "upside_pct": 7.624999999999993,
       "upside_bucket": "0%~10%",
-      "recom_score": 2.26,
-      "recom_score_weighted": 2.26,
+      "recom_score": 2.28,
+      "recom_score_weighted": 2.28,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
@@ -6710,8 +6710,8 @@
       "target_price": 50.67,
       "upside_pct": 6.583929322675641,
       "upside_bucket": "0%~10%",
-      "recom_score": 2.18,
-      "recom_score_weighted": 2.18,
+      "recom_score": 2.21,
+      "recom_score_weighted": 2.21,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
