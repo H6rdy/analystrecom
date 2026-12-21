@@ -1,13 +1,13 @@
 {
   "meta": {
     "source": "finviz",
-    "generated_at_utc": "2026-12-20T01:58:28Z"
+    "generated_at_utc": "2026-12-21T02:08:04Z"
   },
   "sp500_proxy": {
     "symbol": "SPY",
     "price": 727.39,
     "change_pct": null,
-    "asof_utc": "2026-12-20T01:58:29Z"
+    "asof_utc": "2026-12-21T02:08:04Z"
   },
   "rows": [
     {
@@ -547,8 +547,8 @@
       "sector": "Communication Services",
       "industry": "Advertising Agencies",
       "price": 491.71,
-      "target_price": 492.32,
-      "upside_pct": 0.12405686278498251,
+      "target_price": 494.09,
+      "upside_pct": 0.4840251367675963,
       "upside_bucket": "0%~10%",
       "recom_score": 1.5,
       "recom_score_weighted": 1.5,
@@ -578,8 +578,8 @@
       "target_price": 150.38,
       "upside_pct": 17.2188011536363,
       "upside_bucket": "10%~20%",
-      "recom_score": 1.74,
-      "recom_score_weighted": 1.74,
+      "recom_score": 1.7,
+      "recom_score_weighted": 1.7,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
@@ -4033,11 +4033,11 @@
       "sector": "Consumer Cyclical",
       "industry": "Resorts & Casinos",
       "price": 35.28,
-      "target_price": 47.27,
-      "upside_pct": 33.98526077097506,
+      "target_price": 46.64,
+      "upside_pct": 32.199546485260775,
       "upside_bucket": "30%~40%",
-      "recom_score": 1.68,
-      "recom_score_weighted": 1.68,
+      "recom_score": 1.76,
+      "recom_score_weighted": 1.76,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
@@ -4243,8 +4243,8 @@
       "sector": "Consumer Cyclical",
       "industry": "Resorts & Casinos",
       "price": 33.56,
-      "target_price": 37.47,
-      "upside_pct": 11.650774731823589,
+      "target_price": 37.37,
+      "upside_pct": 11.352800953516073,
       "upside_bucket": "10%~20%",
       "recom_score": 2.19,
       "recom_score_weighted": 2.19,
@@ -4313,11 +4313,11 @@
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
       "price": 76.39,
-      "target_price": 75.5,
-      "upside_pct": -1.1650739625605477,
+      "target_price": 75.0,
+      "upside_pct": -1.8196098965833185,
       "upside_bucket": "0%~10%",
-      "recom_score": 2.69,
-      "recom_score_weighted": 2.69,
+      "recom_score": 2.67,
+      "recom_score_weighted": 2.67,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
@@ -4607,11 +4607,11 @@
       "sector": "Consumer Cyclical",
       "industry": "Footwear & Accessories",
       "price": 31.75,
-      "target_price": 35.04,
-      "upside_pct": 10.362204724409452,
-      "upside_bucket": "10%~20%",
-      "recom_score": 2.91,
-      "recom_score_weighted": 2.91,
+      "target_price": 34.84,
+      "upside_pct": 9.732283464566937,
+      "upside_bucket": "0%~10%",
+      "recom_score": 2.96,
+      "recom_score_weighted": 2.96,
       "buy_or_better_count": 0,
       "tier1_buy_count": 0,
       "institutions": []
@@ -6931,8 +6931,8 @@
       "sector": "Consumer Cyclical",
       "industry": "Resorts & Casinos",
       "price": 81.77,
-      "target_price": 113.05,
-      "upside_pct": 38.25363825363826,
+      "target_price": 112.63,
+      "upside_pct": 37.7400024458848,
       "upside_bucket": "30%~40%",
       "recom_score": 1.29,
       "recom_score_weighted": 1.29,
